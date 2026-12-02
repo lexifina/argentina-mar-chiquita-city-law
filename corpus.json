@@ -1,0 +1,21 @@
+{
+ "corpus": "ar/buenos-aires/mar-chiquita/acts",
+ "path": "argentina/buenos-aires/mar-chiquita/acts",
+ "acts": 176,
+ "future_branch": "futuro",
+ "publisher": "Boletín Oficial Municipal de Mar Chiquita (SIBOM)",
+ "name": "Mar Chiquita",
+ "code": "AR-B-MAR-CHIQUITA",
+ "language": "es",
+ "coverage": "176 acts, 176 dated versions from 2018-06-13 to 2019-12-19; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2018-06-13",
+ "record_to": "2026-11-05",
+ "checked_on": "2026-11-05",
+ "record_note": "Publisher: Boletín Oficial Municipal de Mar Chiquita (SIBOM).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
